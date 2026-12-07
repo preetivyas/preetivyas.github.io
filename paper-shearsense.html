@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>What is Affective Touch Made Of? · ACM UIST · Preeti Vyas</title>
+<meta name="description" content="What is Affective Touch Made Of? A Soft Capacitive Sensor Array Reveals the Interplay between Shear, Normal Stress, and Individuality. ACM UIST 2024."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<link rel="icon" type="image/png" href="favicon.png"/>
+<link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="nav-name" style="text-decoration:none">Preeti Vyas</a>
+    <div class="nav-links">
+      <a href="index.html#about">about</a>
+      <a href="index.html#news">news</a>
+      <a href="index.html#publications">publications</a>
+      <a href="index.html#projects">projects</a>
+      <a href="index.html#teaching">teaching</a>
+      <a href="gallery.html">gallery</a>
+      <a href="index.html#contact">contact</a>
+    </div>
+    <button class="nav-hamburger" id="navHamburger" aria-label="Open menu"><i class="fas fa-bars"></i></button>
+  </div>
+</nav>
+
+<div class="page-wrap">
+
+  <a href="all-publications.html" class="back-link">
+    <i class="fas fa-arrow-left"></i> Back to Publications
+  </a>
+
+  <div class="page-tags">
+    <span class="tag tag-haptics">Haptics</span>
+    <span class="tag tag-affective">Affective Computing</span>
+    <span class="tag tag-robotics">Robotics</span>
+  </div>
+
+  <h1 class="page-title">
+    What is Affective Touch Made Of? A Soft Capacitive Sensor Array Reveals the Interplay between Shear, Normal Stress, and Individuality
+  </h1>
+
+  <p class="page-authors">
+    <!-- Please verify and update the full author list -->
+    D. McLaren, J. Gao, X. Yin, R. R. Guerra, <span class="me">P. Vyas</span>, C. Morton, X. L. Cang, Y. Chen, Y. Sun, Y. Li, J. D. W. Madden and K. E. MacLean
+  </p>
+
+  <div class="page-venue">
+    <span style="font-weight:500;color:var(--mid)">ACM UIST · 2024</span>
+    <span style="color:var(--rule)">·</span>
+    <a href="https://doi.org/10.1145/3654777.3676346" target="_blank" style="font-size:.83rem">doi.org/10.1145/3654777.3676346</a>
+  </div>
+
+  <img class="hero-image" src="images/banners/paper-shearsense-hero.png"
+       alt="Flexible conformable multi-touch sensor array for affective haptics"/>
+
+  <div class="pub-links" style="margin-bottom:2.5rem">
+    <a class="pub-link" href="https://www.cs.ubc.ca/labs/spin/sites/default/files/local_pdfs/Affective%20Touch%20Study%20%281%29.pdf" target="_blank"><i class="fas fa-file-pdf"></i> PDF</a>
+    <a class="pub-link" href="https://doi.org/10.1145/3654777.3676346" target="_blank"><i class="fas fa-link"></i> DOI</a>
+    <a class="pub-link" href="https://www.youtube.com/watch?v=yrp0rnbUZkc" target="_blank"><i class="fas fa-video"></i> Video</a>
+  </div>
+
+  <h2 class="section-h2">Abstract</h2>
+  <p class="abstract-text">
+    <!-- Please add the abstract from the published paper -->
+     Humans physically express emotion by modulating parameters that register on mammalian skin mechanoreceptors, but are unavailable in current touch-sensing technology. Greater sensory richness combined with data on affect-expression composition is a prerequisite to estimating affect from touch, with applications including physical human-robot interaction. To examine shear alongside more easily captured normal stresses, we tailored recent capacitive technology to attain performance suitable for affective touch, creating a flexible, reconfigurable and soft 36-taxel array that detects multitouch normal and 2-dimensional shear at ranges of 1.5kPa-43kPa and ± 0.3-3.8kPa respectively, wirelessly at  43Hz (1548 taxels/s). In a deep-learning classification of 9 gestures (N=16), inclusion of shear data improved accuracy to 88%, compared to 80% with normal stress data alone, confirming shear stress’s expressive centrality. Using this rich data, we analyse the interplay of sensed-touch features, gesture attributes and individual differences, propose affective-touch sensing requirements, and share technical considerations for performance and practicality.
+  </p>
+
+  <h2 class="section-h2">Video</h2>
+  <a href="https://www.youtube.com/watch?v=yrp0rnbUZkc" target="_blank" style="display:block;position:relative;border-radius:8px;overflow:hidden;margin-bottom:2.5rem;aspect-ratio:16/9;background:#000;text-decoration:none">
+    <img src="https://img.youtube.com/vi/yrp0rnbUZkc/maxresdefault.jpg" alt="Paper video thumbnail" style="width:100%;height:100%;object-fit:cover;opacity:.85" onerror="this.src=this.src.replace('maxresdefault','hqdefault')"/>
+    <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center">
+      <div style="width:64px;height:64px;background:rgba(200,0,0,.92);border-radius:50%;display:flex;align-items:center;justify-content:center">
+        <div style="width:0;height:0;border-top:14px solid transparent;border-bottom:14px solid transparent;border-left:22px solid #fff;margin-left:5px"></div>
+      </div>
+    </div>
+  </a>
+
+  <h2 class="section-h2">Related Project</h2>
+  <div class="related-box">
+    <div>
+      <h3>Flexible Conformable Multi-Touch Sensors for Affective Haptics</h3>
+      <p>Fabricating and evaluating easily customizable soft multi-touch pressure/shear sensors for affective robotics and wearables.</p>
+    </div>
+    <a href="project-multitouch.html">View Project →</a>
+  </div>
+
+</div>
+
+<footer>
+  <p>© 2026 Preeti Vyas · <a href="index.html">Back to Home ↑</a></p>
+</footer>
+
+<script src="nav.js"></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Multi-Touch Sensors · Preeti Vyas</title>
+<meta name="description" content="Flexible Conformable Multi-Touch Sensors for Affective Haptics — a research project by Preeti Vyas."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<link rel="icon" type="image/png" href="favicon.png"/>
+<link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="nav-name" style="text-decoration:none">Preeti Vyas</a>
+    <div class="nav-links">
+      <a href="index.html#about">about</a>
+      <a href="index.html#news">news</a>
+      <a href="index.html#publications">publications</a>
+      <a href="index.html#projects">projects</a>
+      <a href="index.html#teaching">teaching</a>
+      <a href="gallery.html">gallery</a>
+      <a href="index.html#contact">contact</a>
+    </div>
+    <button class="nav-hamburger" id="navHamburger" aria-label="Open menu"><i class="fas fa-bars"></i></button>
+  </div>
+</nav>
+
+<div class="page-wrap">
+  <a href="all-projects.html" class="back-link"><i class="fas fa-arrow-left"></i> Back to Projects</a>
+
+  <div class="page-tags">
+    <span class="tag tag-haptics">Haptics</span>
+    <span class="tag tag-robotics">Robotics</span>
+  </div>
+
+  <h1 class="page-title">Flexible Conformable Multi-Touch Sensors for Affective Haptics</h1>
+
+  <img class="hero-image" src="images/banners/project-multitouch-hero.jpg" alt="Flexible multi-touch sensor prototype"/>
+
+  <p style="font-size:.95rem;color:var(--mid);line-height:1.8;margin-bottom:1.5rem">
+    Flexible, conformable, and stretchable multi-touch sensors that can sense hover, touch, and pressure 
+    have broad application potential in wearables, affective robotics, full-body sensing, prosthetics, 
+    and rehabilitation. Yet sensors with these combined properties are still in early development and 
+    not commercially available to researchers.
+  </p>
+  <p style="font-size:.95rem;color:var(--mid);line-height:1.8;margin-bottom:1.5rem">
+    In this cross-disciplinary collaboration with the <a href="https://mm.ece.ubc.ca/" target="_blank" style="color:var(--accent)">
+      Molecular Mechatronics Lab</a> (Electrical and Computer Engineering, UBC), we fabricated, tested, and evaluated easily 
+      customizable soft multi-touch pressure/shear sensors designed for affective haptics and robotics applications. 
+      The goal is to provide a flexible sensing solution that the research and maker communities can adapt to their 
+      specific interaction needs.
+  </p>
+
+  <h2 class="section-h2">Research Insights</h2>
+  <p style="font-size:.95rem;color:var(--mid);line-height:1.8;margin-bottom:1rem">
+    A core question motivating this work: <em>what physical forces actually carry emotional meaning in 
+      human touch?</em> When people stroke, squeeze, or pat to convey comfort or affection, their movements
+      register on skin mechanoreceptors as a combination of normal (perpendicular) stress and shear (lateral) 
+      stress, yet most existing touch-sensing technology captures only localization and pressure.
+  </p>
+  <p style="font-size:.95rem;color:var(--mid);line-height:1.8;margin-bottom:1rem">
+    We built a flexible, reconfigurable 36-taxel capacitive array capable of measuring both normal 
+    and 2-dimensional shear forces wirelessly at 43 Hz. Using this sensor, we collected rich data 
+    from participants performing 9 distinct affective gestures and trained deep-learning classifiers 
+    on the resulting signals. Including shear data improved gesture classification accuracy from 80% to 88%, 
+    a meaningful gain that confirms shear stress carries expressive information that pressure alone misses.
+  </p>
+  <p style="font-size:.95rem;color:var(--mid);line-height:1.8;margin-bottom:2rem">
+    Beyond classification, we analyzed how touch features, gesture characteristics, and individual 
+    differences interact, and propose sensing requirements for future affective-touch systems. 
+    This work lays groundwork for richer, more nuanced affect estimation from physical contact 
+    in human-robot interaction and therapeutic haptic devices.
+  </p>
+
+<h2 class="section-h2">Related Publications</h2>
+
+  <a class="paper-mini" href="paper-shearsense.html">
+    <span class="paper-mini-icon"><i class="fas fa-file-alt"></i></span>
+    <span>
+      <span class="paper-mini-title">
+        What is Affective Touch Made Of? A Soft Capacitive Sensor Array Reveals the Interplay between Shear, Normal Stress, and Individuality
+      </span>
+      <span class="paper-mini-meta">
+        ACM UIST · 2024
+      </span>
+    </span>
+  </a>
+
+</div>
+
+<footer><p>© 2026 Preeti Vyas · <a href="index.html">Back to Home ↑</a></p></footer>
+<script src="nav.js"></script>
+</body>
+</html>

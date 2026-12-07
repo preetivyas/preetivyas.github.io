@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Ripe Fruit Detection · Preeti Vyas</title>
+<meta name="description" content="Automatic Ripe Fruit Detection and Sorting Technique — a robotics project by Preeti Vyas."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<link rel="icon" type="image/png" href="favicon.png"/>
+<link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="nav-name" style="text-decoration:none">Preeti Vyas</a>
+    <div class="nav-links">
+      <a href="index.html#about">about</a>
+      <a href="index.html#news">news</a>
+      <a href="index.html#publications">publications</a>
+      <a href="index.html#projects">projects</a>
+      <a href="index.html#teaching">teaching</a>
+      <a href="gallery.html">gallery</a>
+      <a href="index.html#contact">contact</a>
+    </div>
+    <button class="nav-hamburger" id="navHamburger" aria-label="Open menu"><i class="fas fa-bars"></i></button>
+  </div>
+</nav>
+
+<div class="page-wrap">
+  <a href="all-projects.html" class="back-link"><i class="fas fa-arrow-left"></i> Back to Projects</a>
+
+  <div class="page-tags">
+    <span class="tag tag-robotics">Robotics</span>
+  </div>
+
+  <h1 class="page-title">Automatic Ripe Fruit Detection and Sorting Technique</h1>
+
+  <img class="hero-image" src="images/banners/project-ripe-fruit-hero.jpg" alt="Robotic arm assembly for fruit sorting"/>
+
+  <p style="font-size:.95rem;color:var(--mid);line-height:1.8;margin-bottom:1.5rem">
+    Manual sorting of raw and ripe produce is repetitive, error-prone, and scales poorly at the small-to-medium producer or distributor level. For my undergraduate design capstone (supervised by Prof. Jyoti Singhai, NIT-Bhopal), my team designed and prototyped an automated ripe fruit detection and sorting system that integrates real-time computer vision with a custom robotic arm.
+  </p>
+  <p style="font-size:.95rem;color:var(--mid);line-height:1.8;margin-bottom:1.5rem">
+    We implemented a watershed segmentation algorithm to isolate fruit regions from the background, with manually calibrated color parameters to handle variable illumination. A Raspberry Pi camera provided real-time image capture and processing; the resulting signals drove a custom 4-DOF robotic arm capable of grasping, lifting, and precision placing across a sorting surface. We tuned the motor acceleration profile to achieve smooth end-effector transitions, producing a working proof-of-concept demonstrated at final project symposium.
+  </p>
+
+  <!-- <h2 class="section-h2">Files</h2>
+
+  <a class="paper-mini" href="files/robotic_pdf.pdf" target="_blank">
+    <span class="paper-mini-icon"><i class="fas fa-file-alt"></i></span>
+    <span>
+      <span class="paper-mini-title">Ripe Fruit Detection — Project Report</span>
+      <span class="paper-mini-meta">PDF · Full Report</span>
+    </span>
+  </a>
+
+  <a class="paper-mini" href="files/robotic_ppt.pdf" target="_blank">
+    <span class="paper-mini-icon"><i class="fas fa-file-powerpoint"></i></span>
+    <span>
+      <span class="paper-mini-title">Ripe Fruit Detection — Presentation Slides</span>
+      <span class="paper-mini-meta">PDF · Slides</span>
+    </span>
+  </a> -->
+
+</div>
+
+<footer><p>© 2026 Preeti Vyas · <a href="index.html">Back to Home ↑</a></p></footer>
+<script src="nav.js"></script>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>All Projects · Preeti Vyas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<link rel="icon" type="image/png" href="favicon.png"/>
+<link rel="stylesheet" href="styles.css"/>
+<script src="data.js"></script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="nav-name" style="text-decoration:none">Preeti Vyas</a>
+    <div class="nav-links">
+      <a href="index.html#about">about</a>
+      <a href="index.html#news">news</a>
+      <a href="index.html#publications">publications</a>
+      <a href="index.html#projects">projects</a>
+      <a href="index.html#teaching">teaching</a>
+      <a href="gallery.html">gallery</a>
+      <a href="index.html#contact">contact</a>
+    </div>
+    <button class="nav-hamburger" id="navHamburger" aria-label="Open menu"><i class="fas fa-bars"></i></button>
+  </div>
+</nav>
+
+<div class="page-wrap">
+
+  <a href="index.html#projects" class="back-link">
+    <i class="fas fa-arrow-left"></i> Back
+  </a>
+
+  <h1 style="font-family:'DM Serif Display',serif;font-weight:400;font-size:2rem;color:var(--ink);margin-bottom:1.5rem">
+    all projects
+  </h1>
+
+  <div class="filter-bar">
+    <button class="filter-btn active" onclick="filterProjects('all',this)">All</button>
+    <button class="filter-btn" onclick="filterProjects('haptics',this)">Haptics</button>
+    <button class="filter-btn" onclick="filterProjects('affective',this)">Affective Computing</button>
+    <button class="filter-btn" onclick="filterProjects('psychology',this)">Psychology</button>
+    <button class="filter-btn" onclick="filterProjects('robotics',this)">Robotics</button>
+    <button class="filter-btn" onclick="filterProjects('hci',this)">HCI</button>
+  </div>
+
+  <div id="full-proj-list"></div>
+
+</div>
+
+<footer>
+  <p>© 2026 Preeti Vyas · <a href="index.html">Back to Home ↑</a></p>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const all = SITE_DATA.projects.filter(p => !p.hidden);
+  const active    = all.filter(p =>  p.active).sort((a,b) => (b.year||"0").localeCompare(a.year||"0"));
+  const completed = all.filter(p => !p.active).sort((a,b) => (b.year||"0").localeCompare(a.year||"0"));
+
+  function renderCards(projects) {
+    return projects.map(p => {
+      const dataTags  = p.tags.map(t => t.class.replace('tag-','')).join(" ");
+      const linkTarget = p.link.startsWith('http') ? '_blank' : '_self';
+      const yearLabel  = p.year ? (p.active ? `since ${p.year}` : `completed ${p.year}`) : '';
+      return `
+      <div class="proj-card" data-tags="${dataTags}">
+        <img src="${p.thumb}" class="thumb-img" alt="Thumbnail" />
+        <div class="card-content">
+          <div class="proj-tags">${p.tags.map(t => `<span class="proj-tag ${t.class}">${t.label}</span>`).join("")}</div>
+          <h3 class="proj-title"><a href="${p.link}" target="${linkTarget}">${p.title}</a></h3>
+          <p class="proj-desc">${p.desc}</p>
+          <div class="proj-links-wrap">
+            ${yearLabel ? `<span class="proj-tag proj-tag-year">${yearLabel}</span>` : '<span></span>'}
+            <a class="proj-link" href="${p.link}" target="${linkTarget}">Learn more →</a>
+          </div>
+        </div>
+      </div>`;
+    }).join("");
+  }
+
+  let html = "";
+  if (active.length) {
+    html += `<p class="bin-heading">Active</p><div class="project-grid bin-grid">${renderCards(active)}</div>`;
+  }
+  if (completed.length) {
+    if (active.length) html += `<hr class="bin-divider">`;
+    html += `<p class="bin-heading">Completed</p><div class="project-grid bin-grid">${renderCards(completed)}</div>`;
+  }
+  document.getElementById("full-proj-list").innerHTML = html;
+});
+
+function filterProjects(tag, btn) {
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.proj-card[data-tags]').forEach(card => {
+    card.style.display = (tag === 'all' || card.dataset.tags.includes(tag)) ? '' : 'none';
+  });
+  document.querySelectorAll('.bin-grid').forEach(grid => {
+    const hasVisible = [...grid.querySelectorAll('.proj-card')].some(c => c.style.display !== 'none');
+    grid.style.display = hasVisible ? '' : 'none';
+    const heading = grid.previousElementSibling;
+    if (heading && heading.classList.contains('bin-heading')) heading.style.display = hasVisible ? '' : 'none';
+  });
+  const divider = document.querySelector('.bin-divider');
+  if (divider) {
+    const visCount = [...document.querySelectorAll('.bin-heading')].filter(b => b.style.display !== 'none').length;
+    divider.style.display = visCount === 2 ? '' : 'none';
+  }
+}
+</script>
+
+<script src="nav.js"></script>
+</body>
+</html>

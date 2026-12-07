@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>All Publications · Preeti Vyas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<link rel="icon" type="image/png" href="favicon.png"/>
+<link rel="stylesheet" href="styles.css"/>
+<script src="data.js"></script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="nav-name" style="text-decoration:none">Preeti Vyas</a>
+    <div class="nav-links">
+      <a href="index.html#about">about</a>
+      <a href="index.html#news">news</a>
+      <a href="index.html#publications">publications</a>
+      <a href="index.html#projects">projects</a>
+      <a href="index.html#teaching">teaching</a>
+      <a href="gallery.html">gallery</a>
+      <a href="index.html#contact">contact</a>
+    </div>
+    <button class="nav-hamburger" id="navHamburger" aria-label="Open menu"><i class="fas fa-bars"></i></button>
+  </div>
+</nav>
+
+<div class="page-wrap">
+  <a href="index.html#publications" class="back-link">
+    <i class="fas fa-arrow-left"></i> Back
+  </a>
+  <p class="section-label">Research</p>
+  <h1 style="font-family:'DM Serif Display',serif;font-weight:400;font-size:2rem;color:var(--ink);margin-bottom:2rem">
+    publications
+  </h1>
+
+  <div class="filter-bar">
+    <button class="filter-btn active" onclick="filterPubs('all',this)">All</button>
+    <button class="filter-btn" onclick="filterPubs('conference',this)">Conference</button>
+    <button class="filter-btn" onclick="filterPubs('journal',this)">Journal</button>
+    <button class="filter-btn" onclick="filterPubs('extended-abstract',this)">Extended Abstract</button>
+    <button class="filter-btn" onclick="filterPubs('work-in-progress',this)">Work-in-Progress</button>
+    <button class="filter-btn" onclick="filterPubs('thesis',this)">Thesis</button>
+  </div>
+
+  <div id="full-pub-list"></div>
+</div>
+
+<footer>
+  <p>© 2026 Preeti Vyas · <a href="index.html">Back to Home ↑</a></p>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  let htmlOutput = "";
+  let currentYear = "";
+
+  SITE_DATA.publications.filter(p => !p.hidden).forEach(p => {
+    let match = p.year.match(/\d{4}/);
+    let extractedYear = match ? match[0] : "Older";
+
+    if (extractedYear !== currentYear) {
+      if (currentYear !== "") htmlOutput += `</div>`;
+      htmlOutput += `<p class="year-heading" ${currentYear === "" ? 'style="margin-top:0"' : ''}>${extractedYear}</p><div class="pub-list">`;
+      currentYear = extractedYear;
+    }
+
+    let venueHtml = p.venue ? `<span class="pub-venue">${p.venue}</span> · ${p.year}` : `${p.year}`;
+    let badgeHtml = p.badge ? `<span class="pub-badge ${p.badgeClass}">${p.badge}</span>` : '';
+    let linksHtml = '';
+    if(p.pdf) linksHtml += `<a class="pub-link" href="${p.pdf}" target="_blank"><i class="fas fa-file-pdf"></i> PDF</a>`;
+    if(p.doi) linksHtml += `<a class="pub-link" href="${p.doi}" target="_blank"><i class="fas fa-link"></i> DOI</a>`;
+    if(p.video) linksHtml += `<a class="pub-link" href="${p.video}" target="_blank"><i class="fas fa-video"></i> Video</a>`;
+    if(p.data) linksHtml += `<a class="pub-link" href="${p.data}" target="_blank"><i class="fas fa-database"></i> Data</a>`;
+    if(p.tool) linksHtml += `<a class="pub-link" href="${p.tool}" target="_blank"><i class="fas fa-wrench"></i> Tool</a>`;
+    let linkTarget = p.link && p.link.startsWith('http') ? '_blank' : '_self';
+
+    htmlOutput += `
+    <div class="pub-card" data-pubtype="${p.pubtype || ''}" style="margin-bottom: 1.2rem;">
+      <img src="${p.thumb}" class="thumb-img" alt="Thumbnail" />
+      <div class="card-content">
+        ${badgeHtml}
+        <h3 class="pub-title"><a href="${p.link}" target="${linkTarget}">${p.title}</a></h3>
+        <p class="pub-authors">${p.authors.replace('Preeti Vyas', '<span class="me">Preeti Vyas</span>')}</p>
+        <p class="pub-meta">${venueHtml}</p>
+        <div class="card-footer">
+          <div class="pub-links">${linksHtml}</div>
+        </div>
+      </div>
+    </div>`;
+  });
+
+  if (currentYear !== "") htmlOutput += `</div>`;
+  document.getElementById("full-pub-list").innerHTML = htmlOutput;
+});
+
+function filterPubs(type, btn) {
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.pub-card[data-pubtype]').forEach(card => {
+    card.style.display = (type === 'all' || card.dataset.pubtype === type) ? '' : 'none';
+  });
+  document.querySelectorAll('.pub-list').forEach(group => {
+    const visible = [...group.querySelectorAll('.pub-card')].some(c => c.style.display !== 'none');
+    const heading = group.previousElementSibling;
+    if (heading && heading.classList.contains('year-heading')) heading.style.display = visible ? '' : 'none';
+    group.style.display = visible ? '' : 'none';
+  });
+}
+</script>
+<script src="nav.js"></script>
+</body>
+</html>

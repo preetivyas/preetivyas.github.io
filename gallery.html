@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Gallery · Preeti Vyas</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<link rel="icon" type="image/png" href="favicon.png"/>
+<link rel="stylesheet" href="styles.css"/>
+
+<style>
+/* Masonry grid (keeps staggered look) */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  grid-auto-rows: 8px;
+}
+
+/* Year jump bar — sticks just under the site nav */
+.year-jump {
+  position: sticky;
+  top: 3.5rem;
+  z-index: 50;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin: 2rem 0 0;
+  padding: .7rem 0;
+  background: rgba(250,250,250,.95);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--rule);
+}
+.year-jump a {
+  font-size: .8rem;
+  font-weight: 400;
+  color: var(--mid);
+  padding: .2rem .8rem;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: var(--bg-card);
+  transition: color .15s, border-color .15s, background .15s;
+}
+.year-jump a:hover { color: var(--accent); border-color: var(--accent); text-decoration: none; }
+.year-jump a.active { color: #fff; background: var(--accent); border-color: var(--accent); }
+
+/* Year sections */
+.gallery-year {
+  padding: 2.5rem 0 1rem;
+  border-bottom: none;
+  scroll-margin-top: 7rem; /* clear the sticky nav + year bar */
+}
+.year-header {
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+.year-header::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--rule);
+  align-self: center;
+}
+.year-title {
+  font-size: 2.4rem;
+  color: var(--accent);
+  line-height: 1;
+}
+.year-count {
+  font-size: .8rem;
+  color: var(--soft);
+  letter-spacing: .03em;
+}
+
+.gallery-item {
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--bg-card);
+  box-shadow: var(--shadow);
+}
+
+
+.gallery-item img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.gallery-caption {
+  padding: 0.9rem 1rem;
+  font-size: 0.85rem;
+  color: var(--mid);
+  text-align: center;
+  border-top: 1px solid var(--rule);
+}
+
+
+/* Responsive */
+@media (max-width: 800px) {
+  .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 500px) {
+  .gallery-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="nav-name" style="text-decoration:none">Preeti Vyas</a>
+    <div class="nav-links">
+      <a href="index.html#about">about</a>
+      <a href="index.html#news">news</a>
+      <a href="index.html#publications">publications</a>
+      <a href="index.html#projects">projects</a>
+      <a href="index.html#teaching">teaching</a>
+      <a href="gallery.html">gallery</a>
+      <a href="index.html#contact">contact</a>
+    </div>
+    <button class="nav-hamburger" id="navHamburger" aria-label="Open menu"><i class="fas fa-bars"></i></button>
+  </div>
+</nav>
+
+<div class="page-wrap">
+  <a href="index.html" class="back-link"><i class="fas fa-arrow-left"></i> Back to Home</a>
+
+  <h1 class="page-title">gallery</h1>
+  <p style="color:var(--mid);">a collection of photos from the lab, conferences, runs, hikes, art, crochet, poetry, and other life stuffs.</p>
+
+  <div class="year-jump" id="yearJump" role="navigation" aria-label="Jump to year"></div>
+
+  <!-- Add photos anywhere in this list; they're grouped into year sections automatically by data-date -->
+  <div id="gallery">
+
+    <!-- 🔥 Just added data-date, captions untouched -->
+
+    <div class="gallery-item" data-date="2026-11">
+      <img src="images/gallery/thumbs/IMG_2301.jpg" alt="In PhD regalia at UBC convocation" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">"Can I get a dark chocolate brownie, an americano and a CS PhD, please?" Class of 2026 at Alumni Center UBC. Nov 2026.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2026-11">
+      <img src="images/gallery/thumbs/McGill SRL alumni unites.jpg" data-full="images/gallery/McGill SRL alumni unites.jpeg" alt="McGill SRL alumni together" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">McGill <a href="https://srl.mcgill.ca/">SRL</a> alumni reunite at UIST! Nov 2026.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2026-10">
+      <img src="images/gallery/thumbs/open mic.png" alt="open mic performance" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">First time doing open mic at <a href="https://www.sacred-voices.org/">Sacred Voices Denver</a>. What a welcoming community. <a href="https://www.youtube.com/live/LV8Ezp1odQ4?si=z3XHR4wXzqDPHJWP&t=5483">Full Video on YT </a>. Oct 2026.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2026-09">
+      <img src="images/gallery/thumbs/NYC summer.jpg" data-full="images/gallery/NYC summer.jpeg" alt="Colourful head sculpture in front of New York skyscrapers" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Summer in NYC. Sep 2026.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2026-06">
+      <img src="images/gallery/thumbs/official SPIN alumnus now.jpg" data-full="images/gallery/official SPIN alumnus now.jpg" alt="SPIN Lab alumni card and handmade gift" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Officially a SPIN Lab alumnus now. Jun 2026.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2026-06">
+      <img src="images/gallery/thumbs/recording science comm vidoe with UBC cS.jpg" data-full="images/gallery/recording science comm vidoe with UBC cS.jpeg" alt="Recording a science communication video with soft robots" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Recording a <a href="https://youtube.com/shorts/Ux3k0uv_Lso?si=KFZ-sp1SRaengFpG">science communication video</a> with UBC CS. Jun 2026.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2026-06">
+      <img src="images/gallery/thumbs/moa ubc.jpg" data-full="images/gallery/moa ubc.jpeg" alt="Quote on the wall at the Museum of Anthropology" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Museum of Anthropology at UBC. Jun 2026.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2026-05">
+      <img src="images/gallery/thumbs/done and dusted Dr. Vyas and the team of avengers.jpg" data-full="images/gallery/done and dusted Dr. Vyas and the team of avengers.jpeg" alt="Dr. Vyas with the PhD committee" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Done and dusted: Dr. Vyas and the team of Avengers. PhD Defence. May 2026.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2026-05">
+      <img src="images/gallery/thumbs/presenting TCO work at Salish Meet up.jpg" data-full="images/gallery/presenting TCO work at Salish Meet up.JPG" alt="Presenting TCO work on comfort objects" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Presenting TCO work at the Salish SIGCHI Celebration of Research. Vancouver. May 2026.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2026-05">
+      <img src="images/gallery/thumbs/biked to see Kwui maru at Strevenson.jpg" data-full="images/gallery/biked to see Kwui maru at Strevenson.jpeg" alt="Kaiwo Maru tall ship docked at Steveston" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Biked to Steveston to see the Kaiwo Maru tall ship. May 2026.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2026-02">
+      <img src="images/gallery/thumbs/first time at montreal nuit blance.jpg" data-full="images/gallery/first time at montreal nuit blance.jpeg" alt="Projection art on a building at Nuit Blanche" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">First time at <a href="https://nuitblanchemtl.com/en">Montréal's Nuit Blanche</a>. Feb 2026.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2026-01">
+      <img src="images/gallery/thumbs/celebrate 10 years of us by getting married.jpg" data-full="images/gallery/celebrate 10 years of us by getting married.jpg" alt="Wedding celebration with flower petals" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Celebrated 10 years of relationship by getting married! Jan 2026.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2026-12">
+      <img src="images/gallery/thumbs/porteau cove.jpg" data-full="images/gallery/porteau cove.jpeg" alt="Vancouver magnet on a railing at Porteau Cove" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">An afternoon at Porteau Cove. Dec 2026.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2026-12">
+      <img src="images/gallery/thumbs/seeing atoms.jpg" data-full="images/gallery/seeing atoms.jpeg" alt="Atomic lattice projected on a dome ceiling" loading="lazy" decoding="async"/>
+      <div class="gallery-caption"> Seeing atoms projected across a dome. A great science outreach talk by <a href="https://phas.ubc.ca/~jday/" target="_blank" rel="noopener noreferrer">Dr. James Day</a> at the <a href="https://www.spacecentre.ca/" target="_blank" rel="noopener noreferrer">H.R. MacMillan Space Centre</a>. Dec 2026.</div>
+    </div>
+
+
+
+    <div class="gallery-item" data-date="2026-11">
+      <img src="images/gallery/thumbs/cultural crawl 2026.jpg" data-full="images/gallery/cultural crawl 2026.jpeg" alt="Cultural Crawl 2026" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Back in Vancouver just in time for Cultural Crawl. Nov 2026.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2026-11">
+      <img src="images/gallery/thumbs/UIST 2026.jpg" data-full="images/gallery/UIST 2026.jpeg" alt="Friends at UIST 2026" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">UIST'26 with old and new academia friends. Nov 2026.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2026-11">
+      <img src="images/gallery/thumbs/ford model T.jpg" data-full="images/gallery/ford model T.jpeg" alt="Ford Model T" loading="lazy" decoding="async"/>
+      <div class="gallery-caption"> Learned about the advent of assembly line manufacturing at Henry Ford Musuem, Detroit in UIST reception! What an amazing museum! In picture: Ford Model T. Nov 2026.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2026-10">
+      <img src="images/gallery/thumbs/denver palette on canvas.jpg" data-full="images/gallery/denver palette on canvas.jpeg" alt="Denver palette on canvas" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Denver palette on canvas; playing with textures. Oct 2026.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2026-10">
+      <img src="images/gallery/thumbs/haiku robot at cheeseman.jpg" data-full="images/gallery/haiku robot at cheeseman.jpeg" alt="Haiku robot at Cheesman Park" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Learned about <a href="https://www.robothaiku.com/">Haiku robot</a> at Cheesman Park Art Festival. Oct 2026.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2026-09">
+      <img src="images/gallery/thumbs/fall in colorado.jpg" data-full="images/gallery/fall in colorado.jpeg" alt="Fall hike in Colorado" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Fall hike in Colorado in favorite pants. Sep 2026.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2026-09">
+      <img src="images/gallery/thumbs/cheeseman park, denver co.jpg" data-full="images/gallery/cheeseman park, denver co.jpeg" alt="Cheesman Park, Denver" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Cheesman Park scribble. Sep 2026.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2026-08">
+      <img src="images/gallery/thumbs/yellowstone.jpg" data-full="images/gallery/yellowstone.jpeg" alt="Yellowstone" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Yellowstone. Aug 2026.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2026-08">
+      <img src="images/gallery/thumbs/bi bi vancouver party.jpg" data-full="images/gallery/bi bi vancouver party.jpeg" alt="Bye-bye Vancouver party" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Bi Bi Vancouver party at Jericho. Aug 2026.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2026-08">
+      <img src="images/gallery/thumbs/tiramisu for vancouver friends.jpg" data-full="images/gallery/tiramisu for vancouver friends.jpeg" alt="Tiramisu for Vancouver friends" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Tiramisu for Vancouver friends. Aug 2026.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2026-08">
+      <img src="images/gallery/thumbs/last spin meeting ice cream social.jpg" data-full="images/gallery/last spin meeting ice cream social.jpeg" alt="Last SPIN Lab meeting ice cream social" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Last SPIN Lab meeting, with an ice cream social. Happy faces after Rain or Shine frozen treats. Aug 2026.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2026-08">
+      <img src="images/gallery/thumbs/grouse grind aug 2026.jpg" data-full="images/gallery/grouse grind aug 2026.jpeg" alt="Grouse Grind" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Finally did the Grouse Grind and saw these magical rainbow flares on the way back from BC-MC trail. Aug 2026.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2026-07">
+      <img src="images/gallery/thumbs/folk festival july 2026.jpg" data-full="images/gallery/folk festival july 2026.jpeg" alt="Vancouver Folk Fest 2026" loading="lazy" decoding="async"/>
+      <div class="gallery-caption"> Celebrating 4 years of volunteering at Little Folks Tent. Vancouver Folk Fest. Jul 2026.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2026-07">
+      <img src="images/gallery/thumbs/wahleach lake july 2026.jpg" data-full="images/gallery/wahleach lake july 2026.jpg" alt="Wahleach Lake" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Wahleach Lake Camping with the girls. Jul 2026.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2026-06">
+      <img src="images/gallery/thumbs/town of polencia.jpg" data-full="images/gallery/town of polencia.jpeg" alt="Town of Pollença, Mallorca" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Town of Pollença, Mallorca. Was chasing a lighthouse at the edge of the land and landed here as we missed a bus. Jun 2026.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2026-06">
+      <img src="images/gallery/thumbs/mallorca summer jun 2026.jpg" data-full="images/gallery/mallorca summer jun 2026.jpeg" alt="Summer in Mallorca" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Summer walks in Palma. Jun 2026.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2026-06">
+      <img src="images/gallery/thumbs/IMG_9044.jpg" data-full="images/gallery/IMG_9044.jpeg" alt="Aerial view of UBC and Point Grey at sunset" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Flying over UBC and Point Grey at sunset after submitting the final version of my PhD thesis. Jun 2026.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2026-04">
+      <img src="images/gallery/thumbs/IMG_7484.jpg" data-full="images/gallery/IMG_7484.jpeg" alt="Vancouver Sun Run 2026 race bib" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Vancouver Sun Run 2026! Did it again! Apr 2026</div>
+    </div>
+
+    <div class="gallery-item" data-date="2025-10">
+      <img src="images/gallery/thumbs/C150815A-F272-439E-8FE2-309CD4106549.jpg" data-full="images/gallery/C150815A-F272-439E-8FE2-309CD4106549.jpg" alt="Great Trek Half Marathon medal" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Finisher medal at the UBC Great Trek Half Marathon 2025 (21.1 km wohooo!). Oct 2025.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2024-07">
+      <img src="images/gallery/thumbs/IMG_7649.jpg" data-full="images/gallery/IMG_7649.jpeg" alt="Folk Fest fun" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Volunteering @ Vancouver Folk Fest. Jul 2024.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2025-07">
+      <img src="images/gallery/thumbs/IMG_8559.jpg" data-full="images/gallery/IMG_8559.jpeg" alt="Folk Fest fun" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Volunteering @ Vancouver Folk Fest Quintessential. Jul 2025.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2024-11">
+      <img src="images/gallery/thumbs/IMG_1617.jpg" data-full="images/gallery/IMG_1617.jpeg" alt="Late-night prototyping in the SPIN Lab" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Debugging session at the office: Testing three types of physiological sensor suite for performance. Nov 2024.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2024-12">
+      <img src="images/gallery/thumbs/IMG_7229.jpg" data-full="images/gallery/IMG_7229.jpeg" alt="Hand-crocheted scarf" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Had lots of fun making this pastel scarf. Dec 2024.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2024-06">
+      <img src="images/gallery/thumbs/IMG_3965.jpg" data-full="images/gallery/IMG_3965.jpeg" alt="Happraisal study setup in the SPIN Lab" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Happraisal study setup, a zoomorphic CHORA robot and sensor setup in the SPIN Living Lab. Jun 2024</div>
+    </div>
+
+    <div class="gallery-item" data-date="2024-06">
+      <img src="images/gallery/thumbs/IMG_4340.jpg" data-full="images/gallery/IMG_4340.jpeg" alt="EuroHaptics 2024 poster presentation" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Presenting "Towards a Model for Haptics as a Co-Regulation Adjunct" at EuroHaptics, Lille, France. Jun 2024.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2024-05">
+      <img src="images/gallery/thumbs/IMG_3131.jpg" data-full="images/gallery/IMG_3131.jpeg" alt="Building the CHORA prototype" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Pilot testing the CHORA prototype. May 2024.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2024-05">
+      <img src="images/gallery/thumbs/IMG_3059.jpg" data-full="images/gallery/IMG_3059.jpeg" alt="Fleet of CHORA prototypes" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">A batch of CHORA prototypes (without fur cover) ready for studies and demos. May 2024.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2024-07">
+      <img src="images/gallery/thumbs/IMG_4349.jpg" data-full="images/gallery/IMG_4349.jpeg" alt="EuroHaptics 2024 Best Paper nominees" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">EuroHaptics Best Paper nominees our work in the top 5 of 81 accepted papers. A great birthday present! Jul 2024</div>
+    </div>
+
+    <div class="gallery-item" data-date="2024-07">
+      <img src="images/gallery/thumbs/IMG_4351.jpg" data-full="images/gallery/IMG_4351.jpeg" alt="EuroHaptics Great Posters slide" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Featured in the EuroHaptics closing presentation. Jul 2024</div>
+    </div>
+
+    <div class="gallery-item" data-date="2024-07">
+      <img src="images/gallery/thumbs/IMG_4201.jpg" data-full="images/gallery/IMG_4201.jpeg" alt="Conference poster session" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">ShearSense Demo at EuroHaptics. Jul 2024</div>
+    </div>
+
+    <div class="gallery-item" data-date="2023-04">
+      <img src="images/gallery/thumbs/IMG_1765.jpg" data-full="images/gallery/IMG_1765.JPG" alt="Vancouver Sun Run 10K" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Vancouver Sun Run 2023. First 10K! Apr 2023.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2023-03">
+      <img src="images/gallery/thumbs/IMG_7645.jpg" data-full="images/gallery/IMG_7645.JPG" alt="ACM CHI 2023 talk" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Presenting at ACM CHI, Hamburg, Germany. Mar 2023</div>
+    </div>
+
+    <div class="gallery-item" data-date="2023-03">
+      <img src="images/gallery/thumbs/IMG_4702.jpg" data-full="images/gallery/IMG_4702.JPG" alt="Presenting Happraisal at a workshop" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Presenting early conceptual ideas of Happraisal at the CRA-IDEALS, Honululu, Hawaii. Mar 2023</div>
+    </div>
+
+    <div class="gallery-item" data-date="2023-03">
+      <img src="images/gallery/thumbs/open mic.jpg" data-full="images/gallery/open mic.png" alt="Open mic night performance" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Open mic night at Trees Organic Cafe, Vancouver. Mar 2023. </div>
+    </div>
+
+    <div class="gallery-item" data-date="2023-07">
+      <img src="images/gallery/thumbs/IMG_0552.jpg" data-full="images/gallery/IMG_0552.jpeg" alt="Little Folks Folk Fest 2023" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Volunteering @ Vancouver Folk Fest with Sadaf. Jul 2023</div>
+    </div>
+
+    <div class="gallery-item" data-date="2025-09">
+      <img src="images/gallery/thumbs/IMG_0360.jpg" data-full="images/gallery/IMG_0360.jpeg" alt="Photo" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Wrapping up the last Happraisal study. Sep 2025.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2025-09">
+      <img src="images/gallery/thumbs/IMG_0689.jpg" data-full="images/gallery/IMG_0689.jpeg" alt="Photo" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Catching Aspen trees in peak fall. Colorado. Sep 2025.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2024-02">
+      <img src="images/gallery/thumbs/big cedar.jpg" data-full="images/gallery/big cedar.png" alt="Photo" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Went to meet the Big Cedar in Lynn Canyon Provincial Park. Feb 2024.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2024-04">
+      <img src="images/gallery/thumbs/IMG_0851.jpg" data-full="images/gallery/IMG_0851.jpeg" alt="Photo" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Prof. MacLean presenting our Cross-cutting challenge at Haptics Symposium. Long Beach, CA. Apr 2024.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2023-07">
+      <img src="images/gallery/thumbs/IMG_1055.jpg" data-full="images/gallery/IMG_1055.JPG" alt="Photo" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Putting things into perspective at Lindeman Lake, BC. Jul 2023.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2023-08">
+      <img src="images/gallery/thumbs/IMG_1811.jpg" data-full="images/gallery/IMG_1811.jpeg" alt="Photo" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Panorama Ridge, Garibaldi Provincial Park, BC. A solid 1600m of elevation gain and 30km of fun steps with a great crew. Aug 2023.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2025-10">
+      <img src="images/gallery/thumbs/IMG_1830.jpg" data-full="images/gallery/IMG_1830.jpeg" alt="Photo" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Applying Anti-Racist Pedagogy in the Classroom (AA-RPC) Workshop. Oct 2025.</div> 
+    </div>
+
+    <div class="gallery-item" data-date="2025-10">
+      <img src="images/gallery/thumbs/IMG_2035.jpg" data-full="images/gallery/IMG_2035.JPG" alt="Photo" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">    All smiles in the last few kms of my first half-marathon. Crossing Main Mall at UBC. Oct 2025.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2023-04">
+      <img src="images/gallery/thumbs/IMG_6347.jpg" data-full="images/gallery/IMG_6347.jpeg" alt="Photo" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Gathering ideas at the Joan Miró Foundation. Barcelona, Spain. Apr 2023.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2023-04">
+      <img src="images/gallery/thumbs/IMG_6465.jpg" data-full="images/gallery/IMG_6465.jpeg" alt="Photo" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Pre-CHI Via Ferrata made me pursue all kinds of emotion regulation. Solid field work with Suhita. Girona, Spain. Apr 2023.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2023-04">
+      <img src="images/gallery/thumbs/IMG_7642.jpg" data-full="images/gallery/IMG_7642.JPG" alt="Photo" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">CHI volunteers! Hamburg, Germany. Apr 2023.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2025-06">
+      <img src="images/gallery/thumbs/IMG_7686.jpg" data-full="images/gallery/IMG_7686.jpeg" alt="Photo" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Forest Echoes Music Festival. Chilliwack, BC. Jun 2025.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2025-07">
+      <img src="images/gallery/thumbs/IMG_7959.jpg" data-full="images/gallery/IMG_7959.jpeg" alt="Photo" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Birthday long-ride and meditation retreat at Bowen Island, BC. Jul 2025.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2023-05">
+      <img src="images/gallery/thumbs/IMG_8253.jpg" data-full="images/gallery/IMG_8253.jpeg" alt="Photo" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Ready for HapticHIVE. Hackathon, UBC-V and UBC-O. Kelowna, BC. May 2023.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2025-07">
+      <img src="images/gallery/thumbs/IMG_8312.jpg" data-full="images/gallery/IMG_8312.jpeg" alt="Photo" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Three decades. Made during UBC CS Art Circle. Jul 2025.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2024-03">
+      <img src="images/gallery/thumbs/IMG_9316.jpg" data-full="images/gallery/IMG_9316.jpeg" alt="Photo" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">First professional art class. UBC CS Art Circle. Mar 2024.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2025-08">
+      <img src="images/gallery/thumbs/IMG_9491.jpg" data-full="images/gallery/IMG_9491.jpeg" alt="Photo" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Our very first strawberry harvest. Aug 2025.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2025-08">
+      <img src="images/gallery/thumbs/IMG_9869.jpg" data-full="images/gallery/IMG_9869.jpeg" alt="Photo" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Sunset walk with Xincheng. Wreck Beach, UBC. Aug 2025.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2026-04">
+      <img src="images/gallery/thumbs/IMG_7579.jpg" data-full="images/gallery/IMG_7579.jpeg" alt="Photo" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Spotted Kwanzan and Yoshino cherry blossoms on a single tree during a run and then <a href="https://www.independent.ie/life/home-garden/solving-the-mystery-of-two-tone-cherry-trees/36854273.html">solved the mystery!</a>. Vancouver, BC. Apr 2026.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2025-12">
+      <img src="images/gallery/thumbs/IMG_3626.jpg" data-full="images/gallery/IMG_3626.jpeg" alt="Photo" loading="lazy" decoding="async"/>
+      <div class="gallery-caption"> On an island within a lake, on another island, learning how cinnamon sticks are made. Unawatuna, Sri Lanka. Dec 2025.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2025-11">
+      <img src="images/gallery/thumbs/IMG_2527.jpg" data-full="images/gallery/IMG_2527.jpeg" alt="Photo" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Notes from Camille Pissaro at Denver Art Museum. Nov 2025.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2025-07">
+      <img src="images/gallery/thumbs/IMG_8441.jpg" data-full="images/gallery/IMG_8441.jpeg" alt="Photo" loading="lazy" decoding="async"/>
+      <div class="gallery-caption"> Not stuck, just ready for more space. Jul 2025.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2025-05">
+      <img src="images/gallery/thumbs/IMG_6865.jpg" data-full="images/gallery/IMG_6865.jpeg" alt="Photo" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">A cool rock in Pacific Spirit Park and check-in with Milo. May 2025.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2025-04">
+      <img src="images/gallery/thumbs/E0821C63-279A-4D1C-A903-BBBC40C857DC.jpg" data-full="images/gallery/E0821C63-279A-4D1C-A903-BBBC40C857DC.jpg" alt="Photo" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Sun Run Fun with CSGSA. Apr 2025.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2025-03">
+      <img src="images/gallery/thumbs/IMG_4708.jpg" data-full="images/gallery/IMG_4708.jpeg" alt="Photo" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Still life. UBC CS Art Circle. Mar 2025.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2025-03">
+      <img src="images/gallery/thumbs/IMG_4947.jpg" data-full="images/gallery/IMG_4947.jpeg" alt="Photo" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">What a great crew to learn about teaching and gather feedback (on paper flowers). Great weekend! Instructional Skill Workshop, UBC. Mar 2025.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2024-12">
+      <img src="images/gallery/thumbs/IMG_2677.jpg" data-full="images/gallery/IMG_2677.jpeg" alt="Photo" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Flower motifs on arrows. Udaipur, India. Dec 2024.</div>
+    </div>
+
+    <div class="gallery-item" data-date="2024-12">
+      <img src="images/gallery/thumbs/IMG_3200.jpg" data-full="images/gallery/IMG_3200.jpeg" alt="Photo" loading="lazy" decoding="async"/>
+      <div class="gallery-caption">Tree of life, Fishes in a pond (Kamal Talai), and other madhubani art in Shilipigram, Rajasthan, India. Dec 2024.</div>
+    </div>
+
+
+  </div>
+</div>
+
+<footer><p>© 2026 Preeti Vyas · <a href="index.html">Back to Home ↑</a></p></footer>
+
+<script>
+// SORT + GROUP BY YEAR
+// Photos stay one flat list in the HTML; this builds a section per year from data-date.
+const gallery = document.getElementById('gallery');
+const items = Array.from(gallery.querySelectorAll('.gallery-item'));
+items.sort((a, b) => b.dataset.date.localeCompare(a.dataset.date));
+
+const years = [...new Set(items.map(i => i.dataset.date.slice(0, 4)))];
+const jump = document.getElementById('yearJump');
+gallery.innerHTML = '';
+
+years.forEach(year => {
+  const yearItems = items.filter(i => i.dataset.date.startsWith(year));
+  const section = document.createElement('section');
+  section.className = 'gallery-year';
+  section.id = 'y' + year;
+  section.innerHTML =
+    `<div class="year-header"><h2 class="year-title">${year}</h2>` +
+    `<span class="year-count">${yearItems.length} photo${yearItems.length === 1 ? '' : 's'}</span></div>`;
+  const grid = document.createElement('div');
+  grid.className = 'gallery-grid';
+  yearItems.forEach(item => grid.appendChild(item));
+  section.appendChild(grid);
+  gallery.appendChild(section);
+
+  const link = document.createElement('a');
+  link.href = '#y' + year;
+  link.textContent = year;
+  jump.appendChild(link);
+});
+
+// Highlight the year currently on screen in the jump bar
+const jumpLinks = jump.querySelectorAll('a');
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      jumpLinks.forEach(a => a.classList.toggle('active', a.hash === '#' + e.target.id));
+    }
+  });
+}, { rootMargin: '-30% 0px -60% 0px' });
+document.querySelectorAll('.gallery-year').forEach(s => observer.observe(s));
+
+// Masonry — recalculates per-item, handles lazy-loaded images
+function resizeItem(item) {
+  const g = document.querySelector('.gallery-grid');
+  const rowH = parseInt(getComputedStyle(g).getPropertyValue('grid-auto-rows'));
+  const gap  = parseInt(getComputedStyle(g).getPropertyValue('gap'));
+  const h = item.querySelector('img').getBoundingClientRect().height +
+            item.querySelector('.gallery-caption').getBoundingClientRect().height;
+  item.style.gridRowEnd = 'span ' + Math.ceil((h + gap) / (rowH + gap));
+}
+
+function layoutMasonry() {
+  document.querySelectorAll('.gallery-item').forEach(resizeItem);
+}
+
+window.addEventListener('resize', layoutMasonry);
+
+// Re-run masonry each time a lazy image finishes loading
+document.querySelectorAll('.gallery-item img').forEach(img => {
+  if (img.complete) {
+    resizeItem(img.closest('.gallery-item'));
+  } else {
+    img.addEventListener('load', () => resizeItem(img.closest('.gallery-item')));
+  }
+});
+</script>
+
+<script src="nav.js"></script>
+</body>
+</html>

@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Preeti Vyas · PhD Candidate · UBC</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<link rel="icon" type="image/png" href="favicon.png"/>
+<link rel="stylesheet" href="styles.css"/>
+<script src="data.js"></script>
+<script src="bio.js"></script>
+<style>
+/* Page-Specific Layout overrides */
+.about-grid{display:grid;grid-template-columns:220px 1fr;gap:2.5rem;align-items:start}
+.avatar-wrap{position:relative}
+.avatar-wrap img{width:220px;height:220px;border-radius:50%;object-fit:cover;box-shadow:var(--shadow)}
+.about-name{font-size:2.1rem;margin-bottom:.3rem}
+.about-role{font-size:1rem;color:var(--mid);margin-bottom:.2rem;font-style:normal;}
+.about-affil{font-size:.95rem;color:var(--soft);margin-bottom:1.2rem;font-style:normal;}
+.about-bio p{font-size:.95rem;color:var(--mid);margin-bottom:.8rem}
+.about-bio strong{color:var(--ink);font-weight:500}
+.links-row{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:1.2rem}
+.link-chip{display:inline-flex;align-items:center;gap:.35rem;padding:.35rem .8rem;border:1px solid var(--rule);border-radius:2rem;font-size:.78rem;color:var(--mid);transition:all .15s}
+.link-chip:hover{border-color:var(--accent);color:var(--accent);text-decoration:none;background:#f5f0ff}
+.cv-link{background:var(--accent);color:#fff!important;border-color:var(--accent)}
+.meta-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin-top:2rem;padding-top:1.5rem;border-top:1px solid var(--rule)}
+.meta-heading{font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;color:var(--soft);margin-bottom:.8rem}
+.interest-list li{font-size:.88rem;color:var(--mid);padding:.15rem 0;padding-left:1rem;position:relative}
+.interest-list li::before{content:'·';position:absolute;left:0;color:var(--accent)}
+.edu-item{display:flex;gap:.6rem;margin-bottom:.9rem;align-items:flex-start}
+.edu-item i{color:var(--accent);margin-top:.25rem;flex-shrink:0;font-size:.85rem}
+.edu-degree{font-size:.88rem;color:var(--ink);font-weight:400}
+.edu-school{font-size:.8rem;color:var(--soft)}
+#contact .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+.contact-info p{font-size:.9rem;color:var(--mid);margin-bottom:.5rem}
+.social-link{display:flex;align-items:center;gap:.7rem;font-size:.88rem;color:var(--mid);padding:.5rem .8rem;border:1px solid var(--rule);border-radius:var(--radius);transition:all .15s}
+.social-link:hover{border-color:var(--accent);color:var(--accent);text-decoration:none;background:#f5f0ff}
+@media(max-width:640px){
+  .about-grid, .meta-grid, .contact-grid {grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <span class="nav-name">Preeti Vyas</span>
+    <div class="nav-links">
+      <a href="#about">about</a>
+      <a href="#news">news</a>
+      <a href="#publications">publications</a>
+      <a href="#projects">projects</a>
+      <a href="#teaching">teaching</a>
+      <a href="gallery.html">gallery</a>
+      <a href="#contact">contact</a>
+    </div>
+    <button class="nav-hamburger" id="navHamburger" aria-label="Open menu"><i class="fas fa-bars"></i></button>
+  </div>
+</nav>
+
+<section id="about">
+<div class="container">
+  <div class="about-grid">
+    <div class="avatar-col">
+      <div class="avatar-wrap">
+        <img src="authors/admin/avatar_huff6864671b0efc59c7af6137639c3f2e_1379417_270x270_fill_q75_lanczos_center.jpg" alt="Preeti Vyas"/>
+      </div>
+      <div class="breathe-orb" id="breatheOrb" role="button" tabindex="0" aria-label="Breathing exercise – tap to start">
+        <div class="flower-scale">
+          <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <radialGradient id="pg1" cx="50%" cy="20%" r="80%">
+                <stop offset="0%" stop-color="#f0e6ff"/>
+                <stop offset="100%" stop-color="#a78bca"/>
+              </radialGradient>
+              <radialGradient id="pg2" cx="50%" cy="20%" r="80%">
+                <stop offset="0%" stop-color="#fde8f0"/>
+                <stop offset="100%" stop-color="#c87fa0"/>
+              </radialGradient>
+              <radialGradient id="cg" cx="50%" cy="40%" r="60%">
+                <stop offset="0%" stop-color="#c084fc"/>
+                <stop offset="100%" stop-color="#7c3aed"/>
+              </radialGradient>
+            </defs>
+            <ellipse cx="100" cy="52" rx="13" ry="35" fill="url(#pg1)" opacity="0.85" transform="rotate(0 100 100)"/>
+            <ellipse cx="100" cy="52" rx="13" ry="35" fill="url(#pg2)" opacity="0.75" transform="rotate(45 100 100)"/>
+            <ellipse cx="100" cy="52" rx="13" ry="35" fill="url(#pg1)" opacity="0.85" transform="rotate(90 100 100)"/>
+            <ellipse cx="100" cy="52" rx="13" ry="35" fill="url(#pg2)" opacity="0.75" transform="rotate(135 100 100)"/>
+            <ellipse cx="100" cy="52" rx="13" ry="35" fill="url(#pg1)" opacity="0.85" transform="rotate(180 100 100)"/>
+            <ellipse cx="100" cy="52" rx="13" ry="35" fill="url(#pg2)" opacity="0.75" transform="rotate(225 100 100)"/>
+            <ellipse cx="100" cy="52" rx="13" ry="35" fill="url(#pg1)" opacity="0.85" transform="rotate(270 100 100)"/>
+            <ellipse cx="100" cy="52" rx="13" ry="35" fill="url(#pg2)" opacity="0.75" transform="rotate(315 100 100)"/>
+            <ellipse cx="100" cy="67" rx="8" ry="21" fill="#d4b8f0" opacity="0.55" transform="rotate(22.5 100 100)"/>
+            <ellipse cx="100" cy="67" rx="8" ry="21" fill="#f0b8d4" opacity="0.45" transform="rotate(67.5 100 100)"/>
+            <ellipse cx="100" cy="67" rx="8" ry="21" fill="#d4b8f0" opacity="0.55" transform="rotate(112.5 100 100)"/>
+            <ellipse cx="100" cy="67" rx="8" ry="21" fill="#f0b8d4" opacity="0.45" transform="rotate(157.5 100 100)"/>
+            <ellipse cx="100" cy="67" rx="8" ry="21" fill="#d4b8f0" opacity="0.55" transform="rotate(202.5 100 100)"/>
+            <ellipse cx="100" cy="67" rx="8" ry="21" fill="#f0b8d4" opacity="0.45" transform="rotate(247.5 100 100)"/>
+            <ellipse cx="100" cy="67" rx="8" ry="21" fill="#d4b8f0" opacity="0.55" transform="rotate(292.5 100 100)"/>
+            <ellipse cx="100" cy="67" rx="8" ry="21" fill="#f0b8d4" opacity="0.45" transform="rotate(337.5 100 100)"/>
+            <circle cx="100" cy="100" r="22" fill="url(#cg)"/>
+            <circle cx="100" cy="100" r="8"  fill="#fff" opacity="0.4"/>
+          </svg>
+        </div>
+        <div class="breathe-instruction" id="breatheInstruction">touch to breathe</div>
+        <div class="breathe-hint" id="breatheHint">tap to pause</div>
+      </div>
+      <blockquote class="mindful-quote">
+        <p>"Breathing in, I calm body and mind. Breathing out, I smile. Dwelling in the present moment I know this is the only moment."</p>
+        <cite>~ Thich Nhat Hanh ~</cite>
+      </blockquote>
+    </div>
+    <div>
+      <h1 class="about-name" id="bio-name"></h1>
+      <p class="about-role" id="bio-role"></p>
+      <p class="about-affil" id="bio-affil"></p>
+      <div class="about-bio" id="bio-text"></div>
+      <div class="links-row" id="bio-links"></div>
+    </div>
+  </div>
+</div>
+</section>
+
+<section id="news">
+<div class="container">
+  <p class="section-label">Updates</p>
+  <h2 class="section-title">recent news</h2>
+  <ul class="news-list" id="news-list"></ul>
+  <p class="news-more"><a href="all-news.html">See all items →</a></p>
+</div>
+</section>
+
+<section id="publications">
+<div class="container">
+  <p class="section-label">Research</p>
+  <h2 class="section-title">selected publications</h2>
+  <div class="pub-list" id="pub-list"></div>
+  <p class="news-more"><a href="all-publications.html">See all publications →</a></p>
+</div>
+</section>
+
+
+
+<section id="projects">
+<div class="container">
+  <p class="section-label">Work</p>
+  <h2 class="section-title">selected projects</h2>
+  <div class="project-grid" id="proj-list"></div>
+  <p class="news-more"><a href="all-projects.html">See all projects →</a></p>
+</div>
+</section>
+
+<section id="teaching">
+<div class="container">
+  <h2 class="section-title">teaching</h2>
+  <div class="teaching-grid" id="teaching-list"></div>
+</div>
+</section>
+
+<section id="contact">
+<div class="container">
+  <p class="section-label">Get in touch</p>
+  <h2 class="section-title">contact</h2>
+  <div class="contact-grid">
+    <div class="contact-info">
+      <p><i class="fas fa-envelope" style="color:var(--accent);margin-right:.5rem"></i><a href="mailto:pv@cs.ubc.ca">pv@cs.ubc.ca</a></p>
+    </div>
+    <div class="contact-social" id="contact-links"></div>
+  </div>
+</div>
+</section>
+
+<footer>
+  <p>© 2026 Preeti Vyas · <a href="#about">Back to top ↑</a></p>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  document.getElementById("bio-name").innerText = SITE_DATA.bio.name;
+  document.getElementById("bio-role").innerText = SITE_DATA.bio.role;
+  document.getElementById("bio-affil").innerText = SITE_DATA.bio.affiliation;
+
+  // Bio: loaded from bio.js
+  const restParas = window.BIO.paragraphs.map(p => `<p>${p}</p>`).join("");
+  document.getElementById("bio-text").innerHTML = 
+  ` <p id="bio-short">${window.BIO.short}</p>
+  `;
+    //  <div class="bio-more" id="bio-more">${restParas}</div>
+    // <button class="bio-expand-btn" id="bio-toggle">show more <i class="fas fa-chevron-down" style="font-size:.65rem"></i></button>
+// add this between `` above if needed
+
+  // document.getElementById("bio-toggle").addEventListener("click", function() {
+  //   const more = document.getElementById("bio-more");
+  //   const open = more.classList.toggle("open");
+  //   this.innerHTML = open
+  //     ? 'show less <i class="fas fa-chevron-up" style="font-size:.65rem"></i>'
+  //     : 'show more <i class="fas fa-chevron-down" style="font-size:.65rem"></i>';
+  // });
+
+  // document.getElementById("bio-edu").innerHTML = SITE_DATA.bio.education.map(e => `
+  //   <div class="edu-item"><i class="fas fa-graduation-cap"></i>
+  //     <div><p class="edu-degree">${e.degree}</p><p class="edu-school">${e.school}</p></div>
+  //   </div>`).join("");
+
+  document.getElementById("bio-links").innerHTML = `
+    <a class="link-chip cv-link" href="${SITE_DATA.bio.links.cv}" target="_blank"><i class="fas fa-download"></i> CV</a>
+    <a class="link-chip" href="${SITE_DATA.bio.links.scholar}" target="_blank"><i class="fas fa-graduation-cap"></i> Scholar</a>
+    <a class="link-chip" href="${SITE_DATA.bio.links.github}" target="_blank"><i class="fab fa-github"></i></a>
+    <a class="link-chip" href="${SITE_DATA.bio.links.linkedin}" target="_blank"><i class="fab fa-linkedin"></i></a>
+    <a class="link-chip" href="${SITE_DATA.bio.links.twitter}" target="_blank"><i class="fab fa-twitter"></i></a>
+    <a class="link-chip" href="${SITE_DATA.bio.links.bluesky}" target="_blank"><i class="fa-solid fa-cloud"></i></a>
+  `;
+
+  document.getElementById("contact-links").innerHTML = `
+    <a class="social-link" href="${SITE_DATA.bio.links.scholar}" target="_blank"><i class="fas fa-graduation-cap"></i> Google Scholar</a>
+    <a class="social-link" href="${SITE_DATA.bio.links.github}" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+    <a class="social-link" href="${SITE_DATA.bio.links.linkedin}" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+    <a class="social-link" href="${SITE_DATA.bio.links.twitter}" target="_blank"><i class="fab fa-twitter"></i> Twitter</a>
+    <a class="social-link" href="${SITE_DATA.bio.links.bluesky}" target="_blank"><i class="fa-solid fa-cloud"></i> Bluesky</a>
+  `;
+
+  document.getElementById("news-list").innerHTML = SITE_DATA.news.slice(0,5).map(n => `
+    <li class="news-item ${n.isAward ? 'award-news' : ''}"><span class="badge">${n.date}</span> ${n.text}</li>`).join("");
+
+  document.getElementById("pub-list").innerHTML = SITE_DATA.publications.filter(p => !p.hidden).slice(0,4).map(p => {
+    let venueHtml = p.venue ? `<span class="pub-venue">${p.venue}</span> · ${p.year}` : `${p.year}`;
+    let badgeHtml = p.badge ? `<span class="pub-badge ${p.badgeClass}">${p.badge}</span>` : '';
+    let linksHtml = '';
+    if(p.pdf) linksHtml += `<a class="pub-link" href="${p.pdf}" target="_blank"><i class="fas fa-file-pdf"></i> PDF</a>`;
+    if(p.doi) linksHtml += `<a class="pub-link" href="${p.doi}" target="_blank"><i class="fas fa-link"></i> DOI</a>`;
+    if(p.video) linksHtml += `<a class="pub-link" href="${p.video}" target="_blank"><i class="fas fa-video"></i> Video</a>`;
+    if(p.data) linksHtml += `<a class="pub-link" href="${p.data}" target="_blank"><i class="fas fa-database"></i> Data</a>`;
+    if(p.tool) linksHtml += `<a class="pub-link" href="${p.tool}" target="_blank"><i class="fas fa-wrench"></i> Tool</a>`;
+    let linkTarget = p.link.startsWith('http') ? '_blank' : '_self';
+    return `
+    <div class="pub-card">
+      <img src="${p.thumb}" class="thumb-img" alt="Thumbnail" />
+      <div class="card-content">
+        ${badgeHtml}
+        <h3 class="pub-title"><a href="${p.link}" target="${linkTarget}">${p.title}</a></h3>
+        <p class="pub-authors">${p.authors.replace('Preeti Vyas', '<span class="me">Preeti Vyas</span>')}</p>
+        <p class="pub-meta">${venueHtml}</p>
+        <div class="card-footer">
+          <div class="pub-links">${linksHtml}</div>
+        </div>
+      </div>
+    </div>`;
+  }).join("");
+
+  document.getElementById("proj-list").innerHTML = SITE_DATA.projects.filter(p => !p.hidden && p.featured).map(p => {
+    let linkTarget = p.link.startsWith('http') ? '_blank' : '_self';
+    let yearLabel = p.year ? (p.active ? `since ${p.year}` : `completed ${p.year}`) : '';
+    return `
+    <div class="proj-card">
+      <img src="${p.thumb}" class="thumb-img" alt="Thumbnail" />
+      <div class="card-content">
+        <div class="proj-tags">${p.tags.map(t => `<span class="proj-tag ${t.class}">${t.label}</span>`).join("")}</div>
+        <h3 class="proj-title"><a href="${p.link}" target="${linkTarget}">${p.title}</a></h3>
+        <p class="proj-desc">${p.desc}</p>
+        <div class="proj-links-wrap">
+          ${yearLabel ? `<span class="proj-tag proj-tag-year">${yearLabel}</span>` : '<span></span>'}
+          <a class="proj-link" href="${p.link}" target="${linkTarget}">Learn more →</a>
+        </div>
+      </div>
+    </div>`;
+  }).join("");
+
+  // Teaching section
+  document.getElementById("teaching-list").innerHTML = SITE_DATA.teaching.map(t => `
+    <div class="teaching-block">
+      <p class="teaching-role-label">${t.role}</p>
+      <p class="teaching-inst-line">${t.institution} <span>· ${t.location}</span></p>
+      <div>
+        ${t.courses.map(c => `
+          <div class="teaching-course">
+            ${c.code ? `<span class="teaching-code">${c.code}</span>` : ''}
+            <span class="teaching-name">${c.name}</span>
+            <span class="teaching-term">${c.term}</span>
+          </div>`).join("")}
+      </div>
+    </div>`).join("");
+});
+
+// Breathing widget — box breathing 4-4-4-4
+(function() {
+  const orb   = document.getElementById('breatheOrb');
+  const instr = document.getElementById('breatheInstruction');
+  const hint  = document.getElementById('breatheHint');
+  if (!orb) return;
+  let active = false, tid = null;
+
+  function clearTimer() { if (tid) { clearTimeout(tid); tid = null; } }
+
+  function setPhase(cls, text) {
+    orb.classList.remove('inhale', 'hold-in', 'exhale', 'hold-out');
+    if (cls) orb.classList.add(cls);
+    instr.classList.remove('text-fade');
+    void instr.offsetWidth;
+    instr.textContent = text;
+    instr.classList.add('text-fade');
+  }
+
+  function cycle() {
+    setPhase('inhale', 'breathe in...');
+    tid = setTimeout(() => {
+      setPhase('hold-in', 'hold...', 1000);
+      tid = setTimeout(() => {
+        setPhase('exhale', 'breathe out...');
+        tid = setTimeout(() => {
+          setPhase('hold-out', 'hold...', 1000);
+          tid = setTimeout(() => { if (active) cycle(); }, 4000);
+        }, 4000);
+      }, 4000);
+    }, 4000);
+  }
+
+  function start() {
+    active = true;
+    hint.style.visibility = 'visible';
+    cycle();
+  }
+
+  function stop() {
+    active = false;
+    clearTimer();
+    hint.style.visibility = 'hidden';
+    setPhase(null, 'touch to begin');
+  }
+
+  hint.style.visibility = 'hidden';
+
+  orb.addEventListener('click', () => { active ? stop() : start(); });
+  orb.addEventListener('touchstart', (e) => {
+    e.preventDefault();
+    active ? stop() : start();
+  }, { passive: false });
+  orb.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); active ? stop() : start(); }
+  });
+})();
+</script>
+<script src="nav.js"></script>
+</body>
+</html>
