@@ -53,7 +53,7 @@ const SITE_DATA = {
       title: "From Comfort Objects to Haptic Co-Regulation Adjunct: Theory-Driven Design and Evaluation of an Affective Haptic System for Emotion Regulation",
       authors: "Preeti Vyas",
       venue: "University of British Columbia", year: "2026", badge: "PhD Thesis", badgeClass: "thesis",
-      link: "paper-phd-thesis.html", thumb: "images/thumbnails/paper-phd-thesis.png",
+      link: "paper-phd-thesis.html", thumb: "images/thumbnails/paper-phd-thesis.webp",
       pdf: "https://open.library.ubc.ca/media/stream/pdf/24/1.0452816/3", doi: "https://dx.doi.org/10.14288/1.0452816", video: "", data: "", tool: ""
     },
     {
@@ -62,7 +62,7 @@ const SITE_DATA = {
       title: "Tattered Teddies and Pentagram Charms: How People Use Touchable Comfort Objects and What This Means for Designing Affective Haptic Systems",
       authors: "Preeti Vyas, Bereket Guta, Angel Bao, Rúbia Reis Guerra, Mara Solen, Noor Naila Imtinan Himam, Andero Uusberg, Karon E. MacLean",
       venue: "ACM CHI", year: "2026", badge: "🏆 Best Paper Honorable Mention · ACM CHI 2026", badgeClass: "hm",
-      link: "paper-tco.html", thumb: "images/thumbnails/paper-tco-hero.png",
+      link: "paper-tco.html", thumb: "images/thumbnails/paper-tco-hero.webp",
       pdf: "pdfs/Touchable_Comfort_Objects.pdf", doi: "https://doi.org/10.1145/3772318.3793190", video: "https://www.youtube.com/watch?v=eGj8PekyMWw", data: "https://osf.io/7ctvz/overview", tool: "https://ubcspin.github.io/TCO-visualization-dashboard/index.html"
     },
     {
@@ -71,7 +71,7 @@ const SITE_DATA = {
       title: "Haptically Experienced Animacy Through Affiliative Touch Facilitates Emotion Regulation: A Theory-Driven Investigation",
       authors: "Preeti Vyas, Bereket Guta, Tim G. Zhou, Noor Naila Imtinan Himam, Andero Uusberg, Karon E. MacLean",
       venue: "IEEE Transactions on Affective Computing", year: "Early Access, 2026", badge: "New · IEEE TAC 2026", badgeClass: "new",
-      link: "paper-animacy.html", thumb: "images/thumbnails/paper-animacy-hero.png",
+      link: "paper-animacy.html", thumb: "images/thumbnails/paper-animacy-hero.webp",
       pdf: "https://arxiv.org/pdf/2602.07395", doi: "https://doi.org/10.1109/TAFFC.2026.3679286", video: "", data: "", tool: ""
     },
     {
@@ -80,7 +80,7 @@ const SITE_DATA = {
       title: "The Ways that Touch Helps People Hold it Together: Informing Haptic ER Tool Design with Profiles of Individual Susceptibility",
       authors: "Preeti Vyas, Bereket Guta, Negin Hashemzadeh, Noor Naila Imtinan Himam, Labella Li, Andero Uusberg, Karon E. MacLean",
       venue: "", year: "2026", badge: "Under Review", badgeClass: "review",
-      link: "paper-inddiff.html", thumb: "images/thumbnails/paper-inddiff-hero.png",
+      link: "paper-inddiff.html", thumb: "images/thumbnails/paper-inddiff-hero.webp",
       pdf: "", doi: "", video: "", data: "", tool: ""
     },
     {
@@ -89,7 +89,7 @@ const SITE_DATA = {
       title: "Towards a Model for Haptics as a Co-Regulation Adjunct in Cognitive Reappraisal",
       authors: "Preeti Vyas, Andero Uusberg, Karon E. MacLean",
       venue: "EuroHaptics (EH)", year: "2024", badge: "🏆 Honorable Mention", badgeClass: "hm",
-      link: "paper-coregulation.html", thumb: "images/thumbnails/paper-coregulation-hero.png",
+      link: "paper-coregulation.html", thumb: "images/thumbnails/paper-coregulation-hero.webp",
       pdf: "https://www.cs.ubc.ca/labs/spin/sites/default/files/local_pdfs/2024_EuroHaptics_Happraisal_Vyas_Camera_Ready.pdf", doi: "https://doi.org/10.1007/978-3-031-70061-3_15", video: "", data: "", tool: ""
     },
     {
@@ -98,7 +98,7 @@ const SITE_DATA = {
       title: "What is Affective Touch Made Of? A Soft Capacitive Sensor Array Reveals the Interplay between Shear, Normal Stress and Individuality",
       authors: "Devyani McLaren, Jian Gao, Xiulun Yin, Rúbia Reis Guerra, Preeti Vyas, Chrys Morton, Xi Laura Cang, Yizhong Chen, Yiyuan Sun, Ying Li, John David Wyndham Madden and Karon E. MacLean",
       venue: "UIST", year: "2024", badge: "", badgeClass: "",
-      link: "paper-shearsense.html", thumb: "images/thumbnails/paper-shearsense-hero.png",
+      link: "paper-shearsense.html", thumb: "images/thumbnails/paper-shearsense-hero.webp",
       pdf: "https://www.cs.ubc.ca/labs/spin/sites/default/files/local_pdfs/Affective%20Touch%20Study%20%281%29.pdf", doi: "https://doi.org/10.1145/3654777.3676346", video: "https://www.youtube.com/watch?v=yrp0rnbUZkc", data: "", tool: ""
     },
     {
@@ -107,7 +107,7 @@ const SITE_DATA = {
       title: "A Descriptive Analysis of a Formative Decade of Research in Affective Haptic System Design",
       authors: "Preeti Vyas, Unma Desai, Karin Yamakawa, Karon E. MacLean",
       venue: "ACM CHI", year: "2023", badge: "", badgeClass: "",
-      link: "paper-decade-review.html", thumb: "images/thumbnails/paper-decade-review-hero.png",
+      link: "paper-decade-review.html", thumb: "images/thumbnails/paper-decade-review-hero.webp",
       pdf: "https://www.cs.ubc.ca/~pv/publication/2023-chi-affective-haptics/paper.pdf", doi: "https://doi.org/10.1145/3544548.3580735", video: "https://youtu.be/qusxA4SSFoE?si=LBUMepTFnPOwHUkQ", data: "https://osf.io/kg2sm/overview", tool: ""
     },
     {
@@ -116,7 +116,7 @@ const SITE_DATA = {
       title: "Demonstrating Virtual Teamwork with Synchrobots: A Robot-Mediated Approach to Improving Connectedness",
       authors: "Yuna Watanabe, Xi Laura Cang, Rúbia Reis Guerra, Devyani McLaren, Preeti Vyas, Jun Rekimoto, Karon E. MacLean",
       venue: "ACM CHI (Demo)", year: "2023", badge: "", badgeClass: "",
-      link: "paper-synchrobots.html", thumb: "images/thumbnails/paper-synchrobots-hero.png",
+      link: "paper-synchrobots.html", thumb: "images/thumbnails/paper-synchrobots-hero.webp",
       pdf: "https://www.cs.ubc.ca/~pv/publication/2023-chi-synchrobots/paper.pdf", doi: "https://doi.org/10.1145/3544549.3583896", video: "https://youtu.be/-wU3XuPb_ts?si=YbJux4yOIklRiVAW", data: "", tool: ""
     },
     {
@@ -125,7 +125,7 @@ const SITE_DATA = {
       title: "Characterizing Affiliative Touch in Humans and its Role in Advancing Haptic Design",
       authors: "James Kryklywy, Preeti Vyas, Karon E. MacLean, Rebecca Todd",
       venue: "Annals of the New York Academy of Sciences", year: "2023", badge: "", badgeClass: "",
-      link: "paper-affiliative-touch.html", thumb: "images/thumbnails/paper-affiliative-touch-hero.png",
+      link: "paper-affiliative-touch.html", thumb: "images/thumbnails/paper-affiliative-touch-hero.webp",
       pdf: "https://www.cs.ubc.ca/~pv/publication/2023-nyas-affiliative-touch/paper.pdf", doi: "https://doi.org/10.1111/nyas.15056", video: "", data: "", tool: ""
     },
     {
@@ -134,7 +134,7 @@ const SITE_DATA = {
       title: "HapToes: Vibrotactile Numeric Information Delivery via Tactile Toe Display",
       authors: "Preeti Vyas, Feras Al Taha, Jeffrey Blum, Jeremy Cooperstock",
       venue: "IEEE Haptics Symposium", year: "2020", badge: "", badgeClass: "",
-      link: "paper-haptoes-hs.html", thumb: "images/thumbnails/paper-haptoes-hs-hero.png",
+      link: "paper-haptoes-hs.html", thumb: "images/thumbnails/paper-haptoes-hs-hero.webp",
       pdf: "https://www.cs.ubc.ca/~pv/publication/2020-hs-haptoes/paper.pdf", doi: "https://doi.org/10.1109/HAPTICS45997.2020.ras.HAP20.34.8ad689d4", video: "https://www.youtube.com/watch?v=vkHgt0vcSk8", data: "", tool: ""
     },
     {
@@ -143,7 +143,7 @@ const SITE_DATA = {
       title: "Ten Little Fingers, Ten Little Toes: Can Toes Match Fingers for Haptic Discrimination?",
       authors: "Preeti Vyas, Feras Al Taha, Jeffrey Blum, Antoine Weill-Duflos, Jeremy Cooperstock",
       venue: "IEEE Transactions on Haptics", year: "2020", badge: "", badgeClass: "",
-      link: "paper-toh.html", thumb: "images/thumbnails/paper-toh-hero.jpg",
+      link: "paper-toh.html", thumb: "images/thumbnails/paper-toh-hero.webp",
       pdf: "https://www.cs.ubc.ca/~pv/publication/2020-toh-ten-little/paper.pdf", doi: "https://doi.org/10.1109/TOH.2020.2966969", video: "https://www.youtube.com/watch?v=wPfoVUY7HEY", data: "", tool: ""
     },
     {
@@ -152,7 +152,7 @@ const SITE_DATA = {
       title: "HaptiColour: A Haptic Colouring Platform for Practising Mindfulness",
       authors: "Preeti Vyas, Linnea Kirby, Marco Moran-Ledesma",
       venue: "IEEE World Haptics Conference (WHC)", year: "2021", badge: "", badgeClass: "",
-      link: "paper-hapticolour.html", thumb: "images/thumbnails/paper-hapticolour-hero.jpg",
+      link: "paper-hapticolour.html", thumb: "images/thumbnails/paper-hapticolour-hero.webp",
       pdf: "https://www.cs.ubc.ca/~pv/publication/2021-whc-hapticolour/paper.pdf",
       doi: "https://doi.org/10.1109/WHC49131.2021.9517153", video: "https://www.youtube.com/watch?v=stAzZfOQVIc", data: "", tool: "https://github.com/preetivyas/HaptiColour"
     },
@@ -162,7 +162,7 @@ const SITE_DATA = {
       title: "Foot-Based Haptic Interfaces for Numeric Information Delivery and Dance Learning",
       authors: "Preeti Vyas",
       venue: "McGill University", year: "2020", badge: "Master's Thesis", badgeClass: "thesis",
-      link: "paper-thesis.html", thumb: "images/thumbnails/paper-thesis-hero.jpg",
+      link: "paper-thesis.html", thumb: "images/thumbnails/paper-thesis-hero.webp",
       pdf: "https://www.cs.ubc.ca/~pv/publication/2020-mcgill-masters-thesis/paper.pdf", doi: "https://www.proquest.com/openview/d429b7ed7aff5747e315257df087e573/1?pq-origsite=gscholar&cbl=44156", video: "", data: "", tool: ""
     }
   ],
@@ -225,7 +225,7 @@ const SITE_DATA = {
       title: "Happraisal: Facilitating Reappraisal through Haptic Co-Regulation",
       tags: [{label: "Haptics", class: "tag-haptics"}, {label: "Affective Computing", class: "tag-affective"}, {label: "Psychology", class: "tag-psychology"}],
       desc: "Designed and evaluated how haptic interactions with a co-regulating agent can facilitate individuals in practising cognitive reappraisal.",
-      link: "project-happraisal.html", thumb: "images/thumbnails/project-happraisal-hero.png"
+      link: "project-happraisal.html", thumb: "images/thumbnails/project-happraisal-hero.webp"
     },
     {
       hidden: false,
@@ -235,7 +235,7 @@ const SITE_DATA = {
       title: "Understanding Touchable Comfort Objects",
       tags: [{label: "Haptics", class: "tag-haptics"}, {label: "Affective Computing", class: "tag-affective"}],
       desc: "Characterized the types of objects that give people comfort through touch and what makes them emotionally supportive.",
-      link: "project-tco.html", thumb: "images/thumbnails/project-tco-hero.jpg"
+      link: "project-tco.html", thumb: "images/thumbnails/project-tco-hero.webp"
     },
     {
       hidden: false,
@@ -245,7 +245,7 @@ const SITE_DATA = {
       title: "Synchrobots: Haptically-Mediated Online Collaboration",
       tags: [{label: "Haptics", class: "tag-haptics"}, {label: "Robotics", class: "tag-robotics"}, {label: "Psychology", class: "tag-psychology"}],
       desc: "Designed and evaluated how haptic interactions with a social robot can improve connectedness and collaboration in virtual teamwork environments.",
-      link: "project-synchrobots.html", thumb: "images/thumbnails/project-synchrobots-hero.png"
+      link: "project-synchrobots.html", thumb: "images/thumbnails/project-synchrobots-hero.webp"
     },
     {
       hidden: false,
@@ -255,7 +255,7 @@ const SITE_DATA = {
       title: "Analyzing a Decade of Affective Haptics Research",
       tags: [{label: "Haptics", class: "tag-haptics"}, {label: "Affective Computing", class: "tag-affective"}],
       desc: "Conducted a scoping review and descriptive analysis of affective haptics research for years 2010-2021.",
-      link: "project-decade-review.html", thumb: "images/thumbnails/project-decade-review-hero.png"
+      link: "project-decade-review.html", thumb: "images/thumbnails/project-decade-review-hero.webp"
     },
     {
       hidden: false,
@@ -265,7 +265,7 @@ const SITE_DATA = {
       title: "Flexible Conformable Multi-Touch Sensors for Affective Haptics",
       tags: [{label: "Haptics", class: "tag-haptics"}, {label: "Robotics", class: "tag-robotics"}],
       desc: "Fabricated and evaluated customizable soft multi-touch pressure/shear sensors, designed for affective robotics and wearable applications.",
-      link: "project-multitouch.html", thumb: "images/thumbnails/project-multitouch-hero.jpg"
+      link: "project-multitouch.html", thumb: "images/thumbnails/project-multitouch-hero.webp"
     },
     {
       hidden: false,
@@ -275,7 +275,7 @@ const SITE_DATA = {
       title: "Digitizing KidsAction Coaching",
       tags: [{label: "HCI", class: "tag-hci"}],
       desc: "Designed a web app to support home-based physical activity for children with neurodevelopmental disabilities, developed in collaboration with healthcare specialists.",
-      link: "project-kidsaction.html", thumb: "images/thumbnails/project-kidsaction-hero.png"
+      link: "project-kidsaction.html", thumb: "images/thumbnails/project-kidsaction-hero.webp"
     },
     {
       hidden: false,
@@ -285,7 +285,7 @@ const SITE_DATA = {
       title: "Haptic Coloring Platform for Practising Mindfulness",
       tags: [{label: "Haptics", class: "tag-haptics"}, {label: "HCI", class: "tag-hci"}],
       desc: "Designed and developed HaptiColour, a haptic-assisted colouring platform based on a Haply 2-DOF device to help individuals decrease anxiety and foster mindfulness.",
-      link: "project-hapticolor.html", thumb: "images/thumbnails/project-hapticolour-hero.jpg"
+      link: "project-hapticolor.html", thumb: "images/thumbnails/project-hapticolour-hero.webp"
     },
     {
       hidden: true,
@@ -295,7 +295,7 @@ const SITE_DATA = {
       title: "Firest: Visualizing the Impact of Wildfires Across Canada",
       tags: [{label: "HCI", class: "tag-hci"}],
       desc: "Developed a comprehensive visualization dashboard representing wildfires, their effects on air quality, and connections with changing climate patterns.",
-      link: "project-firest.html", thumb: "images/thumbnails/project-firest-hero.png"
+      link: "project-firest.html", thumb: "images/thumbnails/project-firest-hero.webp"
     },
     {
       hidden: false,
@@ -305,7 +305,7 @@ const SITE_DATA = {
       title: "Facilitating Human Interaction with Robot Exercise Coach using Smart Objects",
       tags: [{label: "Robotics", class: "tag-robotics"}, {label: "HCI", class: "tag-hci"}],
       desc: "Developed engaging human-robot interaction scenarios involving smart objects to facilitate engagement with a Baxter robot exercise coach.",
-      link: "project-robot-coach.html", thumb: "images/thumbnails/project-robot-coach-hero.png"
+      link: "project-robot-coach.html", thumb: "images/thumbnails/project-robot-coach-hero.webp"
     },
     {
       hidden: false,
@@ -315,7 +315,7 @@ const SITE_DATA = {
       title: "HapToes: Using Toes as a Medium for Implicit Haptic Communication",
       tags: [{label: "Haptics", class: "tag-haptics"}],
       desc: "Explored the usability of toes as a ten-unit tactile display for conveying semantic information and guidance cues.",
-      link: "project-haptoes.html", thumb: "images/thumbnails/project-haptoes-hero.jpg"
+      link: "project-haptoes.html", thumb: "images/thumbnails/project-haptoes-hero.webp"
     },
     {
       hidden: false,
@@ -325,7 +325,7 @@ const SITE_DATA = {
       title: "Haptic-Assisted Motor Learning for Novice Dancers",
       tags: [{label: "Haptics", class: "tag-haptics"}],
       desc: "Developed a prototype of haptic-based smart shoes to assist new dancers in learning spatial foot movements.",
-      link: "project-dancers.html", thumb: "images/thumbnails/project-dancers-hero.jpg"
+      link: "project-dancers.html", thumb: "images/thumbnails/project-dancers-hero.webp"
     },
     {
       hidden: true,
@@ -335,7 +335,7 @@ const SITE_DATA = {
       title: "Wine and Meal Pairing Recommendation Engine",
       tags: [{label: "HCI", class: "tag-hci"}],
       desc: "Evaluated an experimental mobile application to provide personalized wine suggestions tailored to user preferences and specific meals.",
-      link: "project-wine-pairing.html", thumb: "images/thumbnails/project-wine-pairing-hero.jpg"
+      link: "project-wine-pairing.html", thumb: "images/thumbnails/project-wine-pairing-hero.webp"
     },
     {
       hidden: true,
@@ -345,7 +345,7 @@ const SITE_DATA = {
       title: "Mémoire: Note taking revolutionized",
       tags: [{label: "HCI", class: "tag-hci"}],
       desc: "Designed novel interaction designs to consolidate and streamline the functionality of various note-taking mediums for students.",
-      link: "project-memoire.html", thumb: "images/thumbnails/project-memoire-hero.jpg"
+      link: "project-memoire.html", thumb: "images/thumbnails/project-memoire-hero.webp"
     },
     {
       hidden: true,
@@ -355,7 +355,7 @@ const SITE_DATA = {
       title: "Automatic Ripe Fruit Detection and Sorting Technique",
       tags: [{label: "Robotics", class: "tag-robotics"}],
       desc: "Designed and developed a 4-DOF robotic arm with gripper and implemented image processing algorithms for real-time automated segregation of fruits.",
-      link: "project-ripe-fruit.html", thumb: "images/thumbnails/project-ripe-fruit-hero.jpg"
+      link: "project-ripe-fruit.html", thumb: "images/thumbnails/project-ripe-fruit-hero.webp"
     },
     {
       hidden: false,
@@ -365,7 +365,7 @@ const SITE_DATA = {
       title: "Development of Novel Design for a Hybrid Robot",
       tags: [{label: "Robotics", class: "tag-robotics"}],
       desc: "Developed a novel design for a hybrid robot during aMitacs Globalink Research Internship at York University.",
-      link: "project-hybrid-robot.html", thumb: "images/thumbnails/project-hybrid-robot-hero.jpg"
+      link: "project-hybrid-robot.html", thumb: "images/thumbnails/project-hybrid-robot-hero.webp"
     },
     {
       hidden: true,
@@ -375,7 +375,7 @@ const SITE_DATA = {
       title: "Barcode Scanner: An Inexpensive Product for Small-Scale Retailers",
       tags: [{label: "HCI", class: "tag-hci"}],
       desc: "Designed and developed a barcode scanner equipped with a Raspberry Pi processor and camera for automated billing and inventory management.",
-      link: "project-barcode.html", thumb: "images/thumbnails/project-barcode-hero.jpg"
+      link: "project-barcode.html", thumb: "images/thumbnails/project-barcode-hero.webp"
     }
   ]
 };

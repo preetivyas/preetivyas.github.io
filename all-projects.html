@@ -69,7 +69,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const yearLabel  = p.year ? (p.active ? `since ${p.year}` : `completed ${p.year}`) : '';
       return `
       <div class="proj-card" data-tags="${dataTags}">
-        <img src="${p.thumb}" class="thumb-img" alt="Thumbnail" />
+        <img src="${p.thumb}" class="thumb-img" alt="Thumbnail" loading="lazy" decoding="async" />
         <div class="card-content">
           <div class="proj-tags">${p.tags.map(t => `<span class="proj-tag ${t.class}">${t.label}</span>`).join("")}</div>
           <h3 class="proj-title"><a href="${p.link}" target="${linkTarget}">${p.title}</a></h3>

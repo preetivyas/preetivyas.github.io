@@ -81,7 +81,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     htmlOutput += `
     <div class="pub-card" data-pubtype="${p.pubtype || ''}" style="margin-bottom: 1.2rem;">
-      <img src="${p.thumb}" class="thumb-img" alt="Thumbnail" />
+      <img src="${p.thumb}" class="thumb-img" alt="Thumbnail" loading="lazy" decoding="async" />
       <div class="card-content">
         ${badgeHtml}
         <h3 class="pub-title"><a href="${p.link}" target="${linkTarget}">${p.title}</a></h3>
