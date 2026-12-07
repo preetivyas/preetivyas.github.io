@@ -7,7 +7,7 @@ const SITE_DATA = {
     "Haptics  · Human-Computer Interaction  · Social-Physical Human-Robot Interaction",
     links: {
       cv: "authors/admin/cv.pdf",
-      email: "mailto:pv@cs.ubc.ca",
+      email: "mailto:preetiv@stanford.edu",
       scholar: "https://scholar.google.ca/citations?user=T6flY2cAAAAJ",
       github: "https://github.com/preetivyas",
       linkedin: "https://linkedin.com/in/preetivyas94",
